@@ -40,7 +40,7 @@ React 19 + Vite + TS strict — фронт панели камер классо�
 ## Грабли
 
 - `vite` замаскирован под `rolldown-vite@7.1.12` (npm override) — не настоящий Vite, совместимость плагинов не гарантирована
-- README частично устарел: `.env.development` в репо нет; шаблон — `.env.production`, сам `.env` gitignored (`VITE_API_URL`, `VITE_API_URL_STREAMS`)
+- Шаблон env — `.env.example` (`VITE_API_URL`, `VITE_API_URL_STREAMS`), остальные `.env*` gitignored. Адреса прода задаются в Vercel и в GitHub Variables, в репо их нет
 - TS: `erasableSyntaxOnly` — никаких enum/namespace/parameter properties; включены `noUnusedLocals`/`noUnusedParameters`
 - Сообщения об ошибках backend приходят на русском вне зависимости от языка UI
 - `manualChunks` в `vite.config.ts`: hls.js (~575 KB) — отдельный ленивый чанк `vendor-hls` только для `/streams`

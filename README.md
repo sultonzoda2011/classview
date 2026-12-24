@@ -24,7 +24,7 @@ React + TypeScript приложение: родители смотрят тра�
 
 \`\`\`bash
 npm install
-cp .env.development .env   # VITE_API_URL, VITE_API_URL_STREAMS — адрес backend
+cp .env.example .env       # VITE_API_URL, VITE_API_URL_STREAMS — адрес backend
 npm run dev                # http://localhost:5173
 \`\`\`
 
